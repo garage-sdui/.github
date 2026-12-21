@@ -19,6 +19,10 @@ It is split the way a growing product would be: by who owns a piece and how it s
 
 The repos meet in three places only: published npm packages, the graph, and HTTP calls with tokens.
 
+## Everything in one repository
+
+[garage](https://github.com/garage-sdui/garage) holds all of these as folders, and is where work continues. The separate repos below stay as the split-by-team layout.
+
 ## Read
 
 - [All documents](https://github.com/garage-sdui/stack/blob/main/docs/README.md): getting started, creating a layout, technical flows and more

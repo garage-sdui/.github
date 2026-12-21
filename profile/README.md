@@ -19,6 +19,11 @@ It is split the way a growing product would be: by who owns a piece and how it s
 
 The repos meet in three places only: published npm packages, the graph, and HTTP calls with tokens.
 
+## Read
+
+- [All documents](https://github.com/garage-sdui/stack/blob/main/docs/README.md): getting started, creating a layout, technical flows and more
+- How it works, illustrated: open `stack/docs/how-it-works.html` in a browser after cloning
+
 ## Run it
 
 Needs Docker, Node 24 and Git.
